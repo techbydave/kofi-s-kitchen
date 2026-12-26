@@ -1,0 +1,134 @@
+{
+ "v": 2,
+ "name": "Kofi's Kitchen",
+ "theme": "ember",
+ "motion": "full",
+ "accent": "",
+ "font": "",
+ "colors": {
+  "bg": "#120e0b",
+  "ink": "#f7f4f0",
+  "ac": "#e65f2b",
+  "pn": "#231a15",
+  "g1": "#e65f2b",
+  "g2": "#d4af37",
+  "g3": "#8b2605"
+ },
+ "cta": "Find Today's Stop",
+ "tagline": "Authentic Ghanaian street food on the move",
+ "email": "",
+ "phone": "",
+ "address": "",
+ "seo": {
+  "title": "Kofi's Kitchen | Ghanaian Food Truck",
+  "description": "Follow our weekly route for hot jollof rice, grilled skewers, and plantains."
+ },
+ "sections": [
+  {
+   "id": "ykfsz2",
+   "type": "hero",
+   "layout": "cinema",
+   "title": "Flavours of Accra on the move",
+   "body": "Serving hot jollof, spiced meats, and sweet plantains across the city every week.",
+   "cta": "View Weekly Schedule",
+   "cta2": "See Menu",
+   "art": "jollof"
+  },
+  {
+   "id": "3l5yot",
+   "type": "statement",
+   "text": "Every dish is cooked fresh from scratch using traditional spices, smoky peppers, and recipes passed down through generations.",
+   "note": "The kitchen"
+  },
+  {
+   "id": "xxutg8",
+   "type": "scene",
+   "title": "Slow-cooked and freshly grilled",
+   "body": "Catch the aroma from down the street as we prep the evening rush.",
+   "art": "rice1"
+  },
+  {
+   "id": "6324cb",
+   "type": "list",
+   "title": "Daily Menu",
+   "note": "Subject to change based on market fresh ingredients.",
+   "items": [
+    {
+     "art": "rice4",
+     "title": "Signature Jollof Rice",
+     "body": "Long-grain rice cooked in a rich tomato, onion, and scotch bonnet reduction.",
+     "meta": "$14"
+    },
+    {
+     "art": "rice3",
+     "title": "Grilled Chicken Skewers",
+     "body": "Marinated in ginger, garlic, and locally sourced chili spices.",
+     "meta": "$12"
+    },
+    {
+     "art": "rice2",
+     "title": "Kelewele",
+     "body": "Diced ripe plantains seasoned with ginger, pepper, and fried golden brown.",
+     "meta": "$7"
+    },
+    {
+     "art": "rice1",
+     "title": "Grilled Tilapia",
+     "body": "Whole fish rubbed with a green herb paste and served with banku.",
+     "meta": "$18"
+    }
+   ]
+  },
+  {
+   "id": "bs1ev0",
+   "type": "steps",
+   "title": "Where to find us this week",
+   "items": [
+    {
+     "title": "Tuesday: Downtown Plaza",
+     "body": "11:30 am to 2:30 pm by the fountain."
+    },
+    {
+     "title": "Wednesday: University Campus",
+     "body": "12:00 pm to 3:00 pm near the main library."
+    },
+    {
+     "title": "Thursday: Arts District",
+     "body": "5:00 pm to 9:00 pm alongside the night market."
+    },
+    {
+     "title": "Friday and Saturday: Waterfront Pier",
+     "body": "4:00 pm until the food runs out."
+    }
+   ]
+  },
+  {
+   "id": "gx41xp",
+   "type": "ticker",
+   "items": [
+    {
+     "title": "Hot Jollof"
+    },
+    {
+     "title": "Sweet Plantains"
+    },
+    {
+     "title": "Suya Spices"
+    },
+    {
+     "title": "Fresh Ginger"
+    },
+    {
+     "title": "Street Food"
+    }
+   ]
+  },
+  {
+   "id": "x0u2rc",
+   "type": "contact",
+   "title": "Catch us for lunch",
+   "body": "Want to book the truck for a private event or find out our exact live coordinates today?",
+   "cta": "Send a Message"
+  }
+ ]
+}
